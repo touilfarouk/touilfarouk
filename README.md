@@ -32,6 +32,10 @@
 - 📡 Exploring the Binance API for real-time crypto data.
 
 ---
+```after installation execute pwsh
+winget install --id Microsoft.PowerShell --source winget
+```
+---
 ```sh
 git fetch --all
 for branch in $(git branch -r | grep -v '\->' | sed 's/origin\///'); do
