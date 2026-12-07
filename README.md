@@ -34,6 +34,7 @@
 ---
 ```after installation execute pwsh
 winget install --id Microsoft.PowerShell --source winget
+after installation execute pwsh
 ```
 ---
 ```sh
